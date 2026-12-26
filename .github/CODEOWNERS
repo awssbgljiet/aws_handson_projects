@@ -4,7 +4,6 @@
 
 # Shared root files (repository maintainers)
 /README.md        @rominkevadiya
-/CONTRIBUTING.md  @rominkevadiya
 /.gitignore       @rominkevadiya
 /.github/         @rominkevadiya
 
