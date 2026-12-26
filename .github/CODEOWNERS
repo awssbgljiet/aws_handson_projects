@@ -1,0 +1,14 @@
+# Folder ownership rules for awssbgljiet/aws_handson_projects
+# GitHub automatically requests review from the owner whenever a PR touches their folder.
+# To enforce this strictly, enable "Require review from Code Owners" on the `main` branch.
+
+# Shared root files (repository maintainers)
+/README.md        @rominkevadiya
+/CONTRIBUTING.md  @rominkevadiya
+/.gitignore       @rominkevadiya
+/.github/         @rominkevadiya
+
+# Individual author folders — each person manages only their own folder
+/Mithil_Dave/     @MITHIL-07
+/Vrund_Jotania/   @Vrund2007
+/Yash_Kshatriya/  @Yash19k

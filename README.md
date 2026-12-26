@@ -50,6 +50,8 @@ Simple HTML/CSS/JS frontends connected to AWS serverless backends. Each README i
 | 5 | [PDF Document Converter](Vrund_Jotania/PDF-Converter/README.md) | Beginner | S3 (2 buckets + lifecycle), API Gateway (HTTP API), Lambda (zip), IAM, CloudWatch | Text / `.txt` to downloadable PDF converter with temporary 1-hour pre-signed links |
 | 6 | [Personal Expense Tracker](Vrund_Jotania/Expense-Tracker/README.md) | Intermediate | S3, Cognito, API Gateway (REST API), Lambda, DynamoDB, IAM, CloudWatch | Authenticated expense tracker with per-user data isolation (includes offline Demo Mode) |
 
+*(See [Vrund_Jotania/README.md](Vrund_Jotania/README.md) for this track's index.)*
+
 ---
 
 ### Track 3: Full-Stack Apps with Infrastructure as Code (Advanced)
@@ -60,6 +62,8 @@ Production-style applications deployed with **Terraform** or **AWS SAM** (and ru
 | 7 | [DropVault](Yash_Kshatriya/dropvault/README.md) | Advanced | Terraform, Lambda, S3, DynamoDB, SES, Amplify / CloudFront, React | Encrypted file-sharing app with expiring links, QR codes, quotas, and an admin panel |
 | 8 | [Quibble](Yash_Kshatriya/quibble/README.md) | Advanced | AWS SAM, API Gateway (WebSocket + HTTP), Lambda, DynamoDB, S3, EventBridge, SNS | Real-time multiplayer quiz game for up to 250 players |
 | 9 | [RepoLedger](Yash_Kshatriya/repoledger/README.md) | Advanced | AWS SAM, API Gateway (HTTP API), Lambda, DynamoDB, EventBridge, SSM, Express | GitHub traffic archive & public repository analytics app |
+
+*(See [Yash_Kshatriya/README.md](Yash_Kshatriya/README.md) for this track's index.)*
 
 ---
 
