@@ -1,3 +1,5 @@
+> ← [All Projects](../../README.md) / [Mithil Dave](../README.md) / **EC2 Auto Start/Stop Scheduler**
+
 # ⏰ Auto Start/Stop EC2 Scheduler (Cost Saver)
 
 Automatically **stop EC2 instances at night** and **start them every morning** using a serverless scheduler built with EventBridge Scheduler and Lambda. No servers to manage, and almost no cost to run.

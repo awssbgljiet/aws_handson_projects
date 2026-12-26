@@ -1,6 +1,8 @@
-# AWS Hands-On Projects
+> ← [All Projects](../README.md) / **Mithil Dave**
 
-Self-paced AWS serverless projects built for learning by doing. Complete them in order — each project introduces a few more AWS services while keeping costs minimal (most fit within Free Tier / very low usage).
+# Mithil Dave — AWS Hands-On Projects
+
+Self-paced AWS serverless projects built for learning by doing in the **AWS Management Console**. Complete them in order — each project introduces a few more AWS services while keeping costs minimal (most fit within Free Tier / very low usage).
 
 > **Tip:** Enable an **AWS Budgets** zero-spend alert before starting, work in **one region** (e.g. `ap-south-1` Mumbai), and always run the **Cleanup** section at the end of each guide.
 
@@ -12,19 +14,29 @@ Self-paced AWS serverless projects built for learning by doing. Complete them in
 | 2 | [`aws-serverless-contact-form`](aws-serverless-contact-form/README.md) | Beginner → Intermediate | S3 (static site), API Gateway, Lambda, DynamoDB, SES, IAM, CloudWatch | Public contact form that stores messages and emails the admin |
 | 3 | [`aws-serverless-image-gallery`](aws-serverless-image-gallery/README.md) | Intermediate | S3 (private + pre-signed POST), API Gateway, Lambda, DynamoDB, IAM, CloudWatch *(+ optional CloudFront OAC & Vercel)* | Image upload gallery with delete tokens (**Phase 1:** working local app, **Phase 2:** CloudFront + Vercel) |
 
-## Standard Folder Structure
-
-Every project follows the same layout:
+## Folder Structure
 
 ```text
-<project>/
-├── README.md        # Step-by-step guide, "My Values" sheet, testing, cleanup
-├── lambda/          # Lambda function code (Python)
-├── iam/             # Least-privilege IAM policy JSON
-├── s3/              # Bucket policy / CORS config JSON (when used)
-├── frontend/        # Static HTML/CSS/JS frontend (when used)
-├── tests/           # Lambda console test event JSONs (when used)
-└── screenshots/     # Reference screenshots (account IDs/emails redacted)
+Mithil_Dave/
+├── README.md                         # Track 1 index (you are here)
+├── aws-ec2-scheduler/
+│   ├── README.md                     # Step-by-step guide
+│   ├── lambda/                       # Python Lambda code
+│   └── iam/                          # Least-privilege IAM policy JSON
+├── aws-serverless-contact-form/
+│   ├── README.md                     # Step-by-step guide
+│   ├── frontend/                     # Static HTML/CSS/JS form
+│   ├── lambda/                       # Python Lambda code
+│   ├── iam/                          # IAM policy JSON
+│   ├── s3/                           # Bucket policy JSON
+│   └── tests/                        # Lambda test event JSON
+└── aws-serverless-image-gallery/
+    ├── README.md                     # Step-by-step guide (Phase 1 + Phase 2)
+    ├── frontend/                     # Static HTML/CSS/JS gallery
+    ├── lambda/                       # Python Lambda code
+    ├── iam/                          # IAM policy JSON
+    ├── s3/                           # Bucket policy & CORS JSON
+    └── tests/                        # Lambda test event JSONs
 ```
 
 ## Quick Tips Before You Start
@@ -36,4 +48,4 @@ Every project follows the same layout:
 
 ---
 
-Built by the **AWS Student Builders Group, LJIET** (Author: Mithil Dave).
+Built by **Mithil Dave** (`@MITHIL-07`) for **AWS Student Builders Group, LJIET**.

@@ -6,6 +6,30 @@ Every project README is written step-by-step so you can build it **on your own w
 
 ---
 
+## Repository Hierarchy
+
+```text
+aws_handson_projects/
+├── README.md                                  # You are here (all tracks & quick start)
+├── Mithil_Dave/                               # Track 1: AWS Console Hands-On
+│   ├── README.md
+│   ├── aws-ec2-scheduler/README.md
+│   ├── aws-serverless-contact-form/README.md
+│   └── aws-serverless-image-gallery/README.md
+├── Vrund_Jotania/                             # Track 2: Serverless Web Apps
+│   ├── README.md
+│   ├── Website-Uptime-Monitor/README.md
+│   ├── PDF-Converter/README.md
+│   └── Expense-Tracker/README.md
+└── Yash_Kshatriya/                            # Track 3: Full-Stack Apps (IaC)
+    ├── README.md
+    ├── dropvault/README.md
+    ├── quibble/README.md
+    └── repoledger/README.md
+```
+
+---
+
 ## Live Demos
 
 Try these deployed web apps right away (you will deploy your own copy when following each guide):

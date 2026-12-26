@@ -1,3 +1,5 @@
+> ← [All Projects](../../README.md) / [Mithil Dave](../README.md) / **Serverless Image Gallery**
+
 # 🖼 Serverless Image Upload & Gallery Application
 
 A serverless gallery web app. Visitors upload images, the files go **straight to a private Amazon S3 bucket** using a **pre-signed upload**, and the images appear in a live gallery delivered through **Amazon CloudFront**. The website itself is deployed on **Vercel**.
