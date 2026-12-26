@@ -1,0 +1,33 @@
+# Dependencies & virtual environments
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Secrets & local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.tfvars
+!*.tfvars.example
+.jwt-secret
+frontend/config.js
+
+# Build / IaC artifacts
+dist/
+build/
+.aws-build/
+.terraform/
+*.tfstate
+*.tfstate.*
+.aws-sam/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
