@@ -2,6 +2,8 @@
 
 # RepoLedger
 
+> **Live Demo:** https://b5f85zvfrc.execute-api.ap-south-1.amazonaws.com/o *(Author's deployed copy — follow the guide below to deploy your own.)*
+
 GitHub only keeps 14 days of traffic data. RepoLedger keeps it permanently.
 
 - **Look up anyone:** open `/u/<username>` to see a GitHub user's public repositories: stars (with full star history), commits, lines changed, issues, pull requests and contributors. No sign-in needed.

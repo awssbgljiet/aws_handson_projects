@@ -37,6 +37,9 @@ Try these deployed web apps right away (you will deploy your own copy when follo
 - **Website Uptime Monitor:** http://uptime-monitor-134911380977-syd.s3-website-ap-southeast-2.amazonaws.com
 - **PDF Document Converter:** http://pdf-web-e0aa45e9.s3-website-ap-southeast-2.amazonaws.com
 - **Personal Expense Tracker:** http://expense-tracker-134911380977.s3-website-ap-southeast-2.amazonaws.com
+- **DropVault:** https://dropvault.d1m5hv4o1y7mm2.amplifyapp.com
+- **Quibble:** https://quibble-frontendbucket-xbdspxx14ytn.s3.ap-south-1.amazonaws.com/index.html
+- **RepoLedger:** https://b5f85zvfrc.execute-api.ap-south-1.amazonaws.com/o
 
 ---
 

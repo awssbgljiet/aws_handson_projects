@@ -2,6 +2,8 @@
 
 <h1 align="center">DropVault</h1>
 
+> **Live Demo:** https://dropvault.d1m5hv4o1y7mm2.amplifyapp.com *(Author's deployed copy — follow the guide below to deploy your own.)*
+
 <p align="center">
   Share files with links that expire. Serverless on AWS: upload big files in resumable parts, share by
   email, link or QR code, choose how long each link works and how many downloads it allows, see who

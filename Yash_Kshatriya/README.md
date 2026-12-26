@@ -8,11 +8,11 @@ Full-stack, production-style serverless applications deployed with **Terraform**
 
 ## Recommended Learning Order
 
-| # | Project | Level | IaC / Tooling | What It Builds |
-|---|---|---|---|---|
-| 1 | [`dropvault`](dropvault/README.md) | Advanced | Terraform, Lambda, S3, DynamoDB, SES, Amplify / CloudFront, React | Encrypted file-sharing app with expiring links, QR codes, quotas, and an admin panel |
-| 2 | [`quibble`](quibble/README.md) | Advanced | AWS SAM, API Gateway (WebSocket + HTTP), Lambda, DynamoDB, S3, EventBridge, SNS | Real-time multiplayer quiz game for up to 250 players |
-| 3 | [`repoledger`](repoledger/README.md) | Advanced | AWS SAM, API Gateway (HTTP API), Lambda, DynamoDB, EventBridge, SSM, Express | GitHub traffic archive & public repository analytics app |
+| # | Project | Level | IaC / Tooling | What It Builds | Live Demo |
+|---|---|---|---|---|---|
+| 1 | [`dropvault`](dropvault/README.md) | Advanced | Terraform, Lambda, S3, DynamoDB, SES, Amplify / CloudFront, React | Encrypted file-sharing app with expiring links, QR codes, quotas, and an admin panel | https://dropvault.d1m5hv4o1y7mm2.amplifyapp.com |
+| 2 | [`quibble`](quibble/README.md) | Advanced | AWS SAM, API Gateway (WebSocket + HTTP), Lambda, DynamoDB, S3, EventBridge, SNS | Real-time multiplayer quiz game for up to 250 players | https://quibble-frontendbucket-xbdspxx14ytn.s3.ap-south-1.amazonaws.com/index.html |
+| 3 | [`repoledger`](repoledger/README.md) | Advanced | AWS SAM, API Gateway (HTTP API), Lambda, DynamoDB, EventBridge, SSM, Express | GitHub traffic archive & public repository analytics app | https://b5f85zvfrc.execute-api.ap-south-1.amazonaws.com/o |
 
 ## Folder Structure
 
