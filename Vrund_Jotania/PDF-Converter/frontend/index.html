@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cloud PDF Document Converter | AWS Serverless</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Header -->
+    <header class="app-header">
+      <div class="badge">AWS Serverless Project</div>
+      <h1>Cloud PDF Document Converter</h1>
+      <p class="subtitle">Convert plain text or <code>.txt</code> files into clean, downloadable PDFs using AWS Lambda & Amazon S3.</p>
+    </header>
+
+    <!-- Main Card -->
+    <main class="converter-card">
+      
+      <!-- Alert Message Box -->
+      <div id="alertBox" class="alert hidden" role="alert">
+        <span class="alert-icon" id="alertIcon">⚠️</span>
+        <span class="alert-message" id="alertMessage"></span>
+      </div>
+
+      <!-- File Upload Section -->
+      <div class="form-section">
+        <label class="section-label">1. Upload a Plain Text File <span class="optional">(optional)</span></label>
+        <div class="drop-zone" id="dropZone">
+          <input type="file" id="fileInput" accept=".txt,text/plain" class="file-input">
+          <div class="drop-content">
+            <svg class="upload-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12" />
+            </svg>
+            <p class="drop-title">Drag & drop your <code>.txt</code> file here, or <span class="browse-link">browse</span></p>
+            <p class="drop-subtitle" id="fileDetails">Accepts .txt files only</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Text Input Section -->
+      <div class="form-section">
+        <div class="label-row">
+          <label for="textInput" class="section-label">2. Or Enter / Edit Text Content</label>
+          <span class="char-count" id="charCount">0 characters &bull; 0 words</span>
+        </div>
+        <textarea 
+          id="textInput" 
+          placeholder="Type or paste your text here... You can also load a .txt file above and edit it here before converting."
+          rows="10"
+        ></textarea>
+      </div>
+
+      <!-- Optional File Name Input -->
+      <div class="form-section">
+        <label for="filenameInput" class="section-label">3. PDF File Name <span class="optional">(optional)</span></label>
+        <div class="filename-wrapper">
+          <input 
+            type="text" 
+            id="filenameInput" 
+            placeholder="my_document" 
+            maxlength="50"
+            value="my_document"
+          >
+          <span class="extension-label">.pdf</span>
+        </div>
+      </div>
+
+      <!-- Action Button -->
+      <div class="form-actions">
+        <button type="button" id="convertBtn" class="btn btn-primary">
+          <span class="btn-spinner hidden" id="btnSpinner"></span>
+          <span class="btn-text" id="btnText">Convert to PDF</span>
+        </button>
+      </div>
+
+      <!-- Success Download Card -->
+      <div id="resultCard" class="result-card hidden">
+        <div class="result-icon-wrapper">
+          <svg class="success-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+        </div>
+        <div class="result-details">
+          <h3>Conversion Successful!</h3>
+          <p id="resultMeta">Your PDF is ready for download.</p>
+        </div>
+        <div class="result-actions">
+          <a id="downloadBtn" href="#" target="_blank" download class="btn btn-download">
+            <svg class="download-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+            </svg>
+            Download PDF
+          </a>
+        </div>
+      </div>
+
+    </main>
+
+    <!-- Architecture & Info Footer -->
+    <footer class="app-footer">
+      <div class="architecture-tags">
+        <span>Amazon S3 (Frontend & Storage)</span>
+        <span class="arrow">&rarr;</span>
+        <span>Amazon API Gateway (HTTP API)</span>
+        <span class="arrow">&rarr;</span>
+        <span>AWS Lambda (Python PDF Engine)</span>
+      </div>
+      <p class="copyright">Built for learning AWS Serverless Fundamentals &bull; No login required</p>
+    </footer>
+  </div>
+
+  <!-- Configuration and Application Scripts -->
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
+

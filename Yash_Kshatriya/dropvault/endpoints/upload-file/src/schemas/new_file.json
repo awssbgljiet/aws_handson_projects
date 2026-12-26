@@ -1,0 +1,38 @@
+{
+  "definitions": {},
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "title": "New File Schema",
+  "required": [
+    "file_name",
+    "size"
+  ],
+  "properties": {
+    "file_name": {
+      "$id": "#/properties/file_name",
+      "type": "string",
+      "title": "The name under which you want to store your file (no slashes or control characters)",
+      "minLength": 1,
+      "maxLength": 255,
+      "pattern": "^(?!\\.{1,2}$)[^/\\\\\\u0000-\\u001f\\u007f]+$(?!\\n)",
+      "examples": ["report.pdf"]
+    },
+    "content_type": {
+      "$id": "#/properties/content_type",
+      "type": "string",
+      "title": "The MIME type of the file (used for the presigned upload and downloads)",
+      "maxLength": 255,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9!#$&^_.+-]*/[A-Za-z0-9][A-Za-z0-9!#$&^_.+-]*([ \\t]*;[ -~]*)?$(?!\\n)",
+      "examples": ["application/pdf"]
+    },
+    "size": {
+      "$id": "#/properties/size",
+      "type": "integer",
+      "title": "The exact size of the file in bytes: the upload URLs only accept a body of this size. Files over the multipart threshold are uploaded in parts (S3 allows objects up to 5 TiB).",
+      "minimum": 0,
+      "maximum": 5497558138880,
+      "examples": [1048576]
+    }
+  },
+  "additionalProperties": false
+}

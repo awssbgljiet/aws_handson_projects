@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- The login token lives in localStorage: only this site's own scripts may run here. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://*.amazonaws.com wss://*.amazonaws.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Quibble · Play</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script src="/js/theme.js"></script>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body data-page="play">
+  <header class="top">
+    <a class="brand" href="/index.html">Quib<span>ble</span></a>
+    <nav id="nav"></nav>
+  </header>
+  <div id="netbar" class="netbar" role="status" aria-live="polite" hidden></div>
+  <div id="announce" style="max-width:920px;margin:20px auto 0;padding:0 16px" hidden></div>
+  <main id="app"><p class="muted">Loading…</p></main>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="/config.js"></script>
+  <script type="module" src="/js/app.js"></script>
+  <script type="module" src="/js/announce.js"></script>
+</body>
+</html>
