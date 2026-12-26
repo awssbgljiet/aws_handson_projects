@@ -2,7 +2,9 @@
 
 # RepoLedger
 
-> **Live Demo:** https://b5f85zvfrc.execute-api.ap-south-1.amazonaws.com/o *(Author's deployed copy — follow the guide below to deploy your own.)*
+> **Live Demo:** https://b5f85zvfrc.execute-api.ap-south-1.amazonaws.com/ *(Author's deployed copy — follow the guide below to deploy your own.)*
+
+![RepoLedger landing page](screenshots/01-landing.png)
 
 GitHub only keeps 14 days of traffic data. RepoLedger keeps it permanently.
 

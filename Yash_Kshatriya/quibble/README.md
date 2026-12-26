@@ -4,6 +4,10 @@
 
 > **Live Demo:** https://quibble-frontendbucket-xbdspxx14ytn.s3.ap-south-1.amazonaws.com/index.html *(Author's deployed copy — follow the guide below to deploy your own.)*
 
+| Landing Page | Interactive AWS Walkthrough |
+|---|---|
+| ![Quibble landing page](screenshots/01-landing.png) | ![Quibble interactive AWS walkthrough](screenshots/02-how-it-works.png) |
+
 **Quibble is a real-time multiplayer quiz game built entirely on serverless AWS.**
 One person hosts a game and gets a 6-character code, up to 250 players join from their phones, and everyone races the same countdown. Faster correct answers score more points.
 

@@ -4,6 +4,8 @@
 
 > **Live Demo:** http://expense-tracker-134911380977.s3-website-ap-southeast-2.amazonaws.com *(Author's deployed copy — follow the guide below to build your own.)*
 
+![Personal Expense Tracker Dashboard](screenshots/01-web-app.png)
+
 A lightweight, beginner-friendly Personal Expense Tracker built with **HTML, CSS, Vanilla JavaScript**, and **AWS Serverless Services** (S3, Cognito, API Gateway REST API, Lambda, DynamoDB, and IAM).
 
 Each user signs up with their own email and password, and **only sees and deletes their own expenses** (isolated by their Cognito user ID).

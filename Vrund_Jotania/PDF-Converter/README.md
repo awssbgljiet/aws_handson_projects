@@ -4,6 +4,8 @@
 
 > **Live Demo:** http://pdf-web-e0aa45e9.s3-website-ap-southeast-2.amazonaws.com *(Author's deployed copy — follow the guide below to build your own.)*
 
+![Cloud PDF Document Converter](screenshots/01-web-app.png)
+
 A simple, beginner-friendly serverless web application where users enter text or upload a `.txt` file and convert it into a downloadable PDF using **Amazon S3, Amazon API Gateway (HTTP API), AWS Lambda (Python), and AWS IAM**.
 
 > **Level:** Beginner  |  **Cost:** Free Tier / ~\$0 for workshop use  |  **Time:** ~30–40 minutes
